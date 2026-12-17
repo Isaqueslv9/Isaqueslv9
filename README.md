@@ -1,8 +1,12 @@
 # Olá, eu sou o Isaque Sebastião
 
-**Cloud/DevOps | AWS | IaC | Docker | Kubernetes | CI/CD | DevSecOps | Observabilidade**
+**Cloud/DevOps Engineer | AWS | IaC | Docker | CI/CD | DevSecOps | FinOps | Observabilidade**
 
-**Profissional de Cloud/DevOps com experiência prática em AWS — infraestrutura como código com Terraform e Ansible, pipelines CI/CD com camadas de segurança integradas (SAST, secret scanning, scan de containers) e observabilidade com Prometheus/Grafana.**
+Atuo com construção, automação e segurança de infraestrutura em nuvem, com foco no ecossistema AWS.
+
+Tenho experiência prática em projetos envolvendo infraestrutura como código (Terraform e Ansible), conteinerização com Docker, automação de pipelines CI/CD e integração de práticas DevSecOps, incluindo análise estática de código, detecção de secrets e segurança de containers.
+
+Também estudo e aplico conceitos de observabilidade, monitoramento e arquitetura de soluções em nuvem, buscando desenvolver infraestruturas escaláveis, seguras e resilientes.
 
 ---
 
